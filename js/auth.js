@@ -1,14 +1,11 @@
-// js/auth.js
 
-// دالة تحديث الـ navbar بناءً على حالة التوكن
 function updateNavbar() {
   const token = localStorage.getItem("userToken");
   const authDiv = document.getElementById("authLinks");
 
-  if (!authDiv) return; // لو الـ div مش موجود، متعملش حاجة
+  if (!authDiv) return;
 
   if (token) {
-    // المستخدم مسجل دخول
     authDiv.innerHTML = `
       <a onclick="loadPage('profile')" class="flex items-center gap-2">
         <img 
@@ -25,25 +22,18 @@ function updateNavbar() {
       </a>
     `;
   } else {
-    // مش مسجل دخول
     authDiv.innerHTML = `
       <a onclick="loadPage('register')" class="hover:text-purple-300 transition">Register</a>
       <a onclick="loadPage('login')" class="hover:text-purple-300 transition">Login</a>
     `;
   }
 }
-
-// دالة تسجيل الخروج
 function logout() {
   localStorage.removeItem("userToken");
   localStorage.removeItem("userName");
   localStorage.removeItem("userPhoto");
   loadPage('home');
-  // ممكن تضيفي alert أو toast لو حابة
-  // alert("تم تسجيل الخروج بنجاح");
 }
-
-// نفذ التحديث لما الصفحة تحمل
 document.addEventListener("DOMContentLoaded", updateNavbar);
 
 updateNavbar();

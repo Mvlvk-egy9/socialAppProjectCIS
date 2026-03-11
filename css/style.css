@@ -2,10 +2,9 @@ body {
     margin: 0;
     padding: 0;
     min-height: 100vh;
-    /* تأكدي من مسار الصورة واسمها صح */
     background-image: url('../pics/Gemini_Generated_Image_h3lzkrh3lzkrh3lz.png'); 
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    background-attachment: fixed; /* عشان الخلفية تفضل ثابتة والمحتوى يتحرك فوقها */
+    background-attachment: fixed;
 }

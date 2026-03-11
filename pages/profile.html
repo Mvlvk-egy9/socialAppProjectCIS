@@ -1,0 +1,89 @@
+<div id="navbar"></div>
+
+<div class="min-h-screen bg-gradient-to-br from-[#7245d3] via-[#20003e] to-[#7245d3] ">
+
+  <!-- Cover Photo + Profile Picture -->
+  <div class="relative h-80 md:h-96 bg-gradient-to-br from-purple-900 to-indigo-900">
+    <!-- Cover Image (لو عندك صورة، غيري src) -->
+    <img 
+      src="https://images.unsplash.com/photo-1557683316-973673baf926?auto=format&fit=crop&q=80&w=2000" 
+      alt="Cover" 
+      class="w-full h-full object-cover opacity-70"
+    />
+    
+<!-- Profile Picture Overlay -->
+<div class="absolute -bottom-16 left-6 md:left-12 group">   <!-- أضفت class="group" -->
+
+  <img 
+    src="../pics/icon-web project.jpeg" 
+    alt="Profile Picture" 
+    class="w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-purple-500/50 shadow-2xl object-cover bg-gradient-to-br from-purple-800 to-indigo-800 p-1"
+  />
+
+
+</div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="max-w-5xl mx-auto px-4 md:px-8 pt-20 pb-16">
+    
+    <!-- User Info -->
+    <div class="text-center md:text-left mb-10">
+      <h1 class="text-4xl md:text-5xl font-bold text-white drop-shadow-lg">
+        Loka.a
+      </h1>
+      <p class="text-xl text-purple-300/90 mt-2">@loka_a • Cairo, Egypt</p>
+      
+      <p class="mt-4 text-gray-300 max-w-2xl mx-auto md:mx-0">
+        Software Developer | Building Mawj | Love dark themes & coffee ☕ | Always learning new things ✨
+      </p>
+
+      <div class="flex flex-wrap justify-center md:justify-start gap-6 mt-6 text-gray-300">
+        <div>
+          <span class="font-bold text-white">248</span> Friends
+        </div>
+        <div>
+          <span class="font-bold text-white">1.2K</span> Posts
+        </div>
+        <div>
+          <span class="font-bold text-white">Joined</span> March 2025
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="flex flex-wrap justify-center md:justify-start gap-4 mt-8">
+        <button class="px-8 py-3 bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 hover:from-blue-500 hover:via-purple-500 hover:to-indigo-500 text-white font-semibold rounded-xl shadow-lg transition-all duration-300 hover:scale-[1.03]">
+          change password
+        </button>
+      </div>
+    </div>
+    <!-- Posts Grid (مثال بسيط - هتضيفي البوستات ديناميكيًا بالـ JS) -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Post Example 1 -->
+      <div class="bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl overflow-hidden shadow-lg">
+        <img src="https://images.unsplash.com/photo-1557683311-973673bafdbd?auto=format&fit=crop&q=80&w=800" alt="Post" class="w-full h-64 object-cover">
+        <div class="p-5">
+          <p class="text-white">Just launched a new feature on Mawj! 🚀 What do you think?</p>
+          <div class="flex items-center gap-4 mt-4 text-gray-400 text-sm">
+            <span><i class="fa-solid fa-heart"></i> 142</span>
+            <span><i class="fa-solid fa-comment"></i> 38</span>
+            <span><i class="fa-solid fa-share"></i> 12</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Post Example 2 -->
+      <div class="bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl overflow-hidden shadow-lg">
+        <div class="p-6 text-center text-gray-300 py-20">
+          <i class="fa-solid fa-image text-6xl text-purple-500/50 mb-4"></i>
+          <p>No image in this post</p>
+        </div>
+        <div class="p-5 border-t border-white/10">
+          <p class="text-white">Coffee time ☕ Thinking about the next big update...</p>
+        </div>
+      </div>
+
+      <!-- يمكنك إضافة المزيد من البوستات هنا ديناميكيًا بالـ JS -->
+    </div>
+  </div>
+</div>

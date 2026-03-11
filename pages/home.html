@@ -1,0 +1,159 @@
+<div id="navbar"></div>
+<div class="min-h-screen pt-28 pb-16 bg-gradient-to-br from-[#0a001f] via-[#1a0033] to-[#2a004a]">
+  <div class="max-w-2xl w-full mx-auto px-4 py-8 space-y-8">
+    
+    <!-- Create Post Card -->
+<div class="pb-40">
+      <div class="bg-white/5 backdrop-blur-2xl border border-white/10 rounded-3xl shadow-2xl shadow-purple-900/40 overflow-hidden transform transition-all duration-500 hover:shadow-purple-500 hover:scale-[1.015]">
+      
+      <div class="flex items-center gap-4 px-6 pt-6 pb-4 border-b border-white/10">
+        <img 
+          src="../pics/icon-web project.jpeg" 
+          alt="Your Profile" 
+          class="w-12 h-12 rounded-full border-2 border-purple-400/50 object-cover shadow-md"
+        />
+        <div>
+          <h3 class="font-semibold text-white text-lg">What's on your mind, Loka.a?</h3>
+          <p class="text-xs text-gray-300/80 flex items-center gap-1">
+            Public • <i class="fa-solid fa-earth-americas text-xs"></i>
+          </p>
+        </div>
+      </div>
+
+      <form id="postForm" class="px-6 pb-8 pt-4 space-y-5">
+        <textarea
+          id="caption"
+          placeholder="Write something here..."
+          class="w-full px-5 py-4 bg-white/5 border border-purple-500/20 rounded-2xl text-white placeholder-gray-400/70 focus:outline-none focus:border-purple-400/50 focus:ring-2 focus:ring-purple-500/30 focus:bg-white/10 transition-all duration-300 resize-none min-h-[120px] max-h-[400px] text-lg"
+          rows="4"
+        ></textarea>
+
+        <div id="imagePreview" class="hidden mt-3 rounded-2xl overflow-hidden border border-purple-500/20 bg-black/20">
+          <img id="previewImg" class="w-full h-auto max-h-96 object-contain" alt="Preview">
+        </div>
+
+        <div class="flex items-center justify-between pt-4 border-t border-white/10">
+          <label 
+            for="imageInput" 
+            class="flex items-center gap-3 cursor-pointer px-5 py-3 rounded-xl hover:bg-white/10 transition-all duration-300 text-gray-200 hover:text-white group"
+          >
+            <i class="fa-solid fa-images text-2xl text-green-400 group-hover:text-green-300 transition"></i>
+            <span class="font-medium">Photo / Video</span>
+          </label>
+
+          <input type="file" id="imageInput" accept="image/*" class="hidden" />
+
+          <button
+            type="submit"
+            class="px-8 py-3 bg-gradient-to-r from-blue-600/90 via-purple-600/90 to-indigo-600/90 hover:from-blue-500 hover:via-purple-500 hover:to-indigo-500 text-white font-semibold rounded-xl shadow-lg shadow-purple-900/40 transition-all duration-300 hover:scale-[1.03] disabled:opacity-50"
+          >
+            Post
+          </button>
+        </div>
+      </form>
+    </div>
+</div>
+    <!-- Posts Section static-->
+    <div class="space-y-6">
+      <!-- Post 1 -->
+      <div class="bg-white/5 backdrop-blur-2xl border border-white/10 rounded-3xl shadow-xl shadow-purple-900/30 overflow-hidden transform transition-all duration-500 hover:shadow-purple-600/40 hover:scale-[1.01]">
+        <div class="flex items-center gap-4 p-5 border-b border-white/10">
+          <img 
+            src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=200" 
+            alt="User" 
+            class="w-12 h-12 rounded-full border-2 border-purple-400/50 object-cover"
+          />
+          <div>
+            <h4 class="font-semibold text-white">Sara Ahmed</h4>
+            <p class="text-xs text-gray-400">2 hours ago • Public</p>
+          </div>
+        </div>
+        <div class="p-6 text-white text-lg leading-relaxed">
+          Just finished my new project! 🚀 Anyone interested in collaborating on a dark mode social app? 😍 #Mawj #WebDev
+        </div>
+        <img 
+          src="https://images.unsplash.com/photo-1557683311-973673bafdbd?auto=format&fit=crop&q=80&w=800" 
+          alt="Post Image" 
+          class="w-full h-96 object-cover"
+        />
+        <div class="flex items-center justify-between px-6 py-4 border-t border-white/10 text-gray-300 text-sm">
+          <div class="flex gap-6">
+            <span class="flex items-center gap-1 hover:text-purple-300 cursor-pointer">
+              <i class="fa-solid fa-heart"></i> 289
+            </span>
+            <span class="flex items-center gap-1 hover:text-purple-300 cursor-pointer">
+              <i class="fa-solid fa-comment"></i> 47
+            </span>
+          </div>
+          <span class="flex items-center gap-1 hover:text-purple-300 cursor-pointer">
+            <i class="fa-solid fa-share"></i> 18
+          </span>
+        </div>
+      </div>
+
+      <!-- Post 2 -->
+      <div class="bg-white/5 backdrop-blur-2xl border border-white/10 rounded-3xl shadow-xl shadow-purple-900/30 overflow-hidden transform transition-all duration-500 hover:shadow-purple-600/40 hover:scale-[1.01]">
+        <div class="flex items-center gap-4 p-5 border-b border-white/10">
+          <img 
+            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200" 
+            alt="User" 
+            class="w-12 h-12 rounded-full border-2 border-purple-400/50 object-cover"
+          />
+          <div>
+            <h4 class="font-semibold text-white">Ahmed Khaled</h4>
+            <p class="text-xs text-gray-400">5 hours ago • Friends only</p>
+          </div>
+        </div>
+        <div class="p-6 text-white text-lg leading-relaxed">
+          Sunset in Cairo never disappoints 🌅 Who's joining me for a walk tomorrow?
+        </div>
+        <div class="px-6 py-4 border-t border-white/10 text-gray-300 text-sm flex justify-between">
+          <div class="flex gap-6">
+            <span class="flex items-center gap-1 hover:text-purple-300 cursor-pointer">
+              <i class="fa-solid fa-heart"></i> 156
+            </span>
+            <span class="flex items-center gap-1 hover:text-purple-300 cursor-pointer">
+              <i class="fa-solid fa-comment"></i> 22
+            </span>
+          </div>
+          <span class="flex items-center gap-1 hover:text-purple-300 cursor-pointer">
+            <i class="fa-solid fa-share"></i> 9
+          </span>
+        </div>
+      </div>
+
+      <!-- Post 3  -->
+      <div class="bg-white/5 backdrop-blur-2xl border border-white/10 rounded-3xl shadow-xl shadow-purple-900/30 overflow-hidden transform transition-all duration-500 hover:shadow-purple-600/40 hover:scale-[1.01]">
+        <div class="flex items-center gap-4 p-5 border-b border-white/10">
+          <img 
+            src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=200" 
+            alt="User" 
+            class="w-12 h-12 rounded-full border-2 border-purple-400/50 object-cover"
+          />
+          <div>
+            <h4 class="font-semibold text-white">Nourhan Ali</h4>
+            <p class="text-xs text-gray-400">Yesterday • Public</p>
+          </div>
+        </div>
+        <div class="p-6 text-white text-lg leading-relaxed">
+          Dark mode is not just a trend, it's a lifestyle. Who's with me? 🖤✨ #DarkModeGang
+        </div>
+        <div class="px-6 py-4 border-t border-white/10 text-gray-300 text-sm flex justify-between">
+          <div class="flex gap-6">
+            <span class="flex items-center gap-1 hover:text-purple-300 cursor-pointer">
+              <i class="fa-solid fa-heart"></i> 412
+            </span>
+            <span class="flex items-center gap-1 hover:text-purple-300 cursor-pointer">
+              <i class="fa-solid fa-comment"></i> 89
+            </span>
+          </div>
+          <span class="flex items-center gap-1 hover:text-purple-300 cursor-pointer">
+            <i class="fa-solid fa-share"></i> 31
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="../js/createPosts.js"></script>
